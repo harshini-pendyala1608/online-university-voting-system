@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log in | University Elections</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header class="topbar"><div class="inner"><a class="brand" href="/"><span class="brand-mark">U</span><span>University Elections<small>Student Voting Portal</small></span></a></div></header>
+  <main class="auth-wrap">
+    <section class="auth-hero">
+      <h1>Your vote, counted once and kept private.</h1>
+      <p>Vote in student council, department and hostel elections from any device. Results are published the moment voting closes.</p>
+      <ul>
+        <li>One vote per student per election, enforced by the database</li>
+        <li>Your choices are stored separately from your identity</li>
+        <li>Submitted votes can never be edited, by anyone</li>
+      </ul>
+    </section>
+    <section class="auth-panel">
+      <div class="card auth-card">
+        <h2>Log in</h2>
+        <p class="muted small">Students log in with their student ID or university email. Election officers use their admin email.</p>
+        <div id="notice"></div>
+        <form id="loginForm" class="form" novalidate>
+          <label>Student ID or email
+            <input name="identifier" autocomplete="username" required placeholder="e.g. 24CSE003">
+          </label>
+          <label>Password
+            <input name="password" type="password" autocomplete="current-password" required>
+          </label>
+          <div id="formError" class="form-error hidden" role="alert"></div>
+          <button class="btn btn-primary btn-block" type="submit">Log in</button>
+        </form>
+        <p class="small muted">New student? <a href="/register">Create your account</a></p>
+      </div>
+    </section>
+  </main>
+  <script src="/js/common.js"></script>
+  <script src="/js/login.js"></script>
+</body>
+</html>

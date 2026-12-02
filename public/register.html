@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Register | University Elections</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header class="topbar"><div class="inner"><a class="brand" href="/"><span class="brand-mark">U</span><span>University Elections<small>Student Voting Portal</small></span></a></div></header>
+  <main class="container">
+    <div class="card auth-card" id="registerCard">
+      <h1>Create your student account</h1>
+      <p class="muted small">Your department, year and group decide which elections you can vote in, so please make sure they are correct.</p>
+      <form id="registerForm" class="form" novalidate>
+        <div class="form-row">
+          <label>Student ID <input name="studentId" required placeholder="e.g. 24CSE105" maxlength="20"><span class="hint">5 to 20 letters or digits</span></label>
+          <label>Full name <input name="fullName" required maxlength="100" autocomplete="name"></label>
+        </div>
+        <label>University email <input name="email" type="email" required autocomplete="email" maxlength="150"></label>
+        <div class="form-row">
+          <label>Department <select name="departmentId" required id="deptSelect"><option value="">Loading...</option></select></label>
+          <label>Year of study
+            <select name="yearOfStudy" required>
+              <option value="">Select</option><option value="1">1st year</option><option value="2">2nd year</option>
+              <option value="3">3rd year</option><option value="4">4th year</option><option value="5">5th year</option>
+            </select>
+          </label>
+          <label>Student group <select name="studentGroup" required id="groupSelect"></select></label>
+        </div>
+        <div class="form-row">
+          <label>Password <input name="password" type="password" required autocomplete="new-password" minlength="8"><span class="hint">At least 8 characters, with a letter and a number</span></label>
+          <label>Confirm password <input name="confirm" type="password" required autocomplete="new-password"></label>
+        </div>
+        <div id="formError" class="form-error hidden" role="alert"></div>
+        <div class="row"><button class="btn btn-primary" type="submit">Create account</button><span class="spacer"></span><a href="/" class="small">Already registered? Log in</a></div>
+      </form>
+    </div>
+  </main>
+  <script src="/js/common.js"></script>
+  <script src="/js/register.js"></script>
+</body>
+</html>
